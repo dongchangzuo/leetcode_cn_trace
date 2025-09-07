@@ -118,31 +118,10 @@ public class Solution423 {
 
             int cnt = nums[i];
 
-            if (cnt > 0) {
+            while (cnt > 0) {
+                sb.append(i);
+                cnt--;
 
-                if (i == 0) {
-                    sb.append("zero");
-                } else if (i == 1) {
-                    sb.append("one");
-
-                } else if (i == 2) {
-                    sb.append("two");
-                } else if (i == 3) {
-                    sb.append("three");
-                } else if (i == 4) {
-                    sb.append("four");
-                } else if (i == 5) {
-                    sb.append("five");
-                } else if (i == 6) {
-                    sb.append("six");
-
-                } else if (i == 7) {
-                    sb.append("seven");
-                } else if (i == 8) {
-                    sb.append("eight");
-                } else {
-                    sb.append("nine");
-                }
             }
         }
 
